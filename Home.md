@@ -2,6 +2,8 @@
 
 A comprehensive guide for Orthodox Jewish families planning hotel stays in Jerusalem.
 
+*Last updated December 31, 2026.*
+
 ## Hotels by Kashrus Level
 
 | Hotel | Certification | Details |
@@ -9,7 +11,9 @@ A comprehensive guide for Orthodox Jewish families planning hotel stays in Jerus
 | [Haneviim Boutique](https://jrmhotels.com/hotels/haneviim-boutique) | Badatz Eida HaChareidis | 49 rooms + 8 apartments |
 | [Yirmiyahu 33](https://jrmhotels.com/hotels/yirmiyahu-33) | Mehadrin by HaRav Efrati | Pool, spa, Mashgiach Temidi |
 | [Prima Palace](https://jrmhotels.com/hotels/prima-palace) | Badatz Agudat Yisrael | Near Geula, on-site mikveh |
-| [Jerusalem Gate](https://jrmhotels.com/hotels/jerusalem-gate) | Rabbanut Mehadrin + OU | 298 rooms, budget option |
+| [Jerusalem Gate](https://jrmhotels.com/hotels/jerusalem-gate) | Rabbanut Yerushalayim Mehadrin, by the hotel's own site | 298 rooms, budget option |
+
+A hechsher can change. Ask to see the current teudah for your dates before you book.
 
 ## Guides
 
@@ -19,4 +23,4 @@ A comprehensive guide for Orthodox Jewish families planning hotel stays in Jerus
 
 ## Contact
 
-[JRM Hotels](https://jrmhotels.com) — 845-410-2665 — booking@jrmhotels.com
+[JRM Hotels](https://jrmhotels.com) — 855-576-8747 — booking@jrmhotels.com
