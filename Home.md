@@ -8,7 +8,7 @@ A comprehensive guide for Orthodox Jewish families planning hotel stays in Jerus
 
 | Hotel | Certification | Details |
 |-------|--------------|---------|
-| [Haneviim Boutique](https://jrmhotels.com/hotels/haneviim-boutique) | Badatz Eida HaChareidis | 49 rooms + 8 apartments, men's mikveh in the building |
+| [Haneviim Boutique](https://jrmhotels.com/hotels/haneviim-boutique) | Badatz Eida HaChareidis | 49 rooms + 8 apartments without meals; men's mikveh in the building |
 | [Yirmiyahu 33](https://jrmhotels.com/hotels/yirmiyahu-33) | Mehadrin by HaRav Efrati | Pool, spa, women's mikveh by appointment |
 | [Prima Palace](https://jrmhotels.com/hotels/prima-palace) | Badatz Agudat Yisrael | Near Geula, men's mikveh on site |
 | [Jerusalem Gate](https://jrmhotels.com/hotels/jerusalem-gate) | Rabbanut Yerushalayim Mehadrin, by the hotel's own site | 298 rooms, budget option |
