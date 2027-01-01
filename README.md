@@ -2,18 +2,18 @@
 
 A curated collection of practical resources for Orthodox Jewish families planning hotel stays in Jerusalem.
 
-*Last updated December 31, 2026.*
+*Last updated January 1, 2027.*
 
 ## The Seven Hotels JRM Books, by Hechsher
 
 | Hotel | Hechsher | Good to know |
 |---|---|---|
-| [Haneviim Boutique](https://jrmhotels.com/hotels/haneviim-boutique) | Badatz Eida HaChareidis, Glatt LeMehadrin | Haneviim Street; 49 rooms, and 8 apartments without meals; shul and mikveh on site |
+| [Haneviim Boutique](https://jrmhotels.com/hotels/haneviim-boutique) | Badatz Eida HaChareidis, Glatt LeMehadrin | Haneviim Street; 49 rooms, and 8 apartments without meals; shul, and a men's mikveh in the building |
 | [Prima Palace](https://jrmhotels.com/hotels/prima-palace) | Badatz Agudat Yisrael | Pines Street, near Geulah; daily minyanim, men's mikveh on site |
-| [Yirmiyahu 33](https://jrmhotels.com/hotels/yirmiyahu-33) | Mehadrin by HaRav Efrati, with a Mashgiach Temidi | Romema; pool and spa with separate hours, closed on Shabbos and Yom Tov |
+| [Yirmiyahu 33](https://jrmhotels.com/hotels/yirmiyahu-33) | Mehadrin by HaRav Efrati | Romema; women's mikveh in the hotel, by appointment; pool and spa with separate hours, closed on Shabbos and Yom Tov |
 | [Jerusalem Gate](https://jrmhotels.com/hotels/jerusalem-gate) | Rabbanut Yerushalayim Mehadrin, by the hotel's own site | Romema; 298 rooms, for large groups |
 | [Skyline Hotel Jerusalem](https://jrmhotels.com/hotels/skyline-jerusalem) | Mehadrin under Rabbanut Yerushalayim, the OU and HaRav Efrati, per the hotel | Kiryat Moshe; newly renovated, near the light rail |
-| [Leonardo Plaza Jerusalem](https://jrmhotels.com/hotels/leonardo-plaza-jerusalem) | Mehadrin, by the hotel's own statement | Near the Great Synagogue; shul on site |
+| [Leonardo Plaza Jerusalem](https://jrmhotels.com/hotels/leonardo-plaza-jerusalem) | Rabbanut Yerushalayim Mehadrin, by the hotel chain's site | Near the Great Synagogue; shul on site |
 | [The David Citadel](https://jrmhotels.com/hotels/david-citadel-jerusalem) | Jerusalem Rabbinate, standard (not mehadrin) | King David Street; the closest of the seven to the Kotel, about 15 to 20 minutes on foot |
 
 A hechsher can change. Ask to see the current teudah for your dates before you book.
